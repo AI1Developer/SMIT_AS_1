@@ -1,0 +1,12 @@
+
+
+
+
+
+
+
+
+[2025-08-24 19:10:37.368491] Added item: Laptop (x2) - Total: 2400.0
+[2025-08-24 19:10:37.373009] Added item: Phone (x1) - Total: 800.0
+[2025-08-24 19:10:37.375214] Discount set to 0%
+[2025-08-24 19:10:37.376643] Calculated total with discount: 2880.0
